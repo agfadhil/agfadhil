@@ -87,9 +87,9 @@
 <div align="center">
   <a href="https://git.io/streak-stats">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=agfadhil&theme=vue-dark&border_radius=10" />
-      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=agfadhil&theme=vue&border_radius=10" />
-      <img src="https://streak-stats.demolab.com?user=agfadhil&theme=vue&border_radius=10" alt="GitHub Streak" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=agfadhil&theme=vue-dark&border_radius=10&timezone=Asia%2FJakarta" />
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=agfadhil&theme=vue&border_radius=10&timezone=Asia%2FJakarta" />
+      <img src="https://streak-stats.demolab.com?user=agfadhil&theme=vue&border_radius=10&timezone=Asia%2FJakarta" alt="GitHub Streak" />
     </picture>
   </a>
 </div>
